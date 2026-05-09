@@ -1,0 +1,20 @@
+
+> resume-builder-backend@1.0.0 dev
+> node --watch server.js
+
+Restarting 'server.js'
+Restarting 'server.js'
+Restarting 'server.js'
+Restarting 'server.js'
+Restarting 'server.js'
+MongoDB connected
+Backend running on port 5000
+Error: Could not find Chrome (ver. 146.0.7680.66). This can occur if either
+ 1. you did not perform an installation before running the script (e.g. `npx puppeteer browsers install chrome`) or
+ 2. your cache path is incorrectly configured (which is: C:\Users\Rajat\.cache\puppeteer).
+For (2), check out our guide on configuring puppeteer at https://pptr.dev/guides/configuration.
+    at ChromeLauncher.resolveExecutablePath (C:\Users\Rajat\Desktop\resume-builder-saas\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:334:27)
+    at ChromeLauncher.computeLaunchArguments (C:\Users\Rajat\Desktop\resume-builder-saas\node_modules\puppeteer-core\lib\cjs\puppeteer\node\ChromeLauncher.js:94:24)
+    at async ChromeLauncher.launch (C:\Users\Rajat\Desktop\resume-builder-saas\node_modules\puppeteer-core\lib\cjs\puppeteer\node\BrowserLauncher.js:85:28)
+    at async generateResumePdf (C:\Users\Rajat\Desktop\resume-builder-saas\backend\services\pdfService.js:76:19)
+    at async downloadResume (C:\Users\Rajat\Desktop\resume-builder-saas\backend\controllers\resumeController.js:82:23)

@@ -1,0 +1,40 @@
+
+> resume-builder-frontend@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.12
+   - Local:        http://localhost:3000
+   - Network:      http://10.5.61.169:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 5.3s
+ ○ Compiling / ...
+ ✓ Compiled / in 16.7s (604 modules)
+ GET / 200 in 19696ms
+ ○ Compiling /templates ...
+ ✓ Compiled /signup in 7.3s (610 modules)
+ GET /signup 200 in 7491ms
+ GET /signup 200 in 411ms
+ GET /templates 200 in 10261ms
+ GET /signup 200 in 268ms
+ GET /templates 200 in 785ms
+ GET /signup 200 in 207ms
+ GET /signup 200 in 113ms
+ GET /signup 200 in 301ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 1781ms (617 modules)
+ GET /dashboard 200 in 2631ms
+ GET /templates 200 in 202ms
+ ○ Compiling /builder/[templateId] ...
+ ✓ Compiled /builder/[templateId] in 2.8s (648 modules)
+ GET /builder/classic 200 in 7585ms
+ GET /builder/classic 200 in 254ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 3.9s (653 modules)
+ GET /builder 404 in 4877ms
+ GET /builder/classic 200 in 588ms
+ GET /dashboard 200 in 93ms
+ GET /signup 200 in 100ms
+ GET / 200 in 93ms
+ GET / 200 in 289ms
